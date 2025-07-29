@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="root"></div>
+
+    <script>
+        const rootDiv = document.querySelector('div');
+        function onLoad() {
+            const items = [
+                {
+                    name: 'sushi',
+                    description: 'yummy'
+                },
+                {
+                    name: 'chicken',
+                    description: 'tasty'
+                }
+            ]
+
+            items.forEach((item) => {
+
+                rootDiv.innerHTML += `
+                <div class="box All dinner">
+                    <div class="box-img">
+                        <img src="img/e18.jpg">
+                        
+                        </div>
+                        <div class="text">
+                            <h3>${item.name}</h3><hr>
+                            <section>${item.description}</section>
+                            <div class="stars">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star-half"></i>
+                            </div>
+                    </div>
+                </div>
+                `
+            })
+        }
+        onLoad();
+    </script>
+</body>
+
+</html>
